@@ -42,6 +42,9 @@ I gave voice agents to everything that would sit still: [I gave OpenClaw a voice
 ### Latest from my desk
 
 <!-- DEVTO:START -->
+- [Building a Compliant BFSI Voice Agent](https://dev.to/sanchita_sunil/building-a-compliant-bfsi-voice-agent-e4d) <sub>Jul 16</sub>
+- [Building a fully autonomous AI Receptionist](https://dev.to/sanchita_sunil/building-a-fully-autonomous-ai-receptionist-1394) <sub>Jul 2</sub>
+- [I Gave OpenClaw a Voice and It Ordered Me Dinner](https://dev.to/sanchita_sunil/i-gave-openclaw-a-voice-and-it-ordered-me-dinner-40og) <sub>Jun 3</sub>
 <!-- DEVTO:END -->
 
 <br>
