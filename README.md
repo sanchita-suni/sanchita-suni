@@ -51,5 +51,5 @@ I gave voice agents to everything that would sit still: [I gave OpenClaw a voice
 
 <img src="assets/gargi_walking.svg" alt="A dot-drawn quadruped walking across the page" width="100%">
 
-<p align="center"><i>Gargi says hi.</i> · <a href="https://www.linkedin.com/in/sanchita-sunil">LinkedIn</a> · <a href="https://dev.to/sanchita_sunil">Dev.to</a> · sanchitasunilj@gmail.com<br>
+<p align="center"><i>Gargi says hi.</i> · <a href="https://www.linkedin.com/in/sanchita-sunil">LinkedIn</a> · <a href="https://www.youtube.com/@sans_stack">YouTube</a> · <a href="https://www.instagram.com/sans.stack/">Instagram</a> · <a href="https://waitihaveanidea.substack.com">Substack</a> · <a href="https://dev.to/sanchita_sunil">Dev.to</a> · sanchitasunilj@gmail.com<br>
 When I'm not building: Bharatanatyam, painting, running.</p>
