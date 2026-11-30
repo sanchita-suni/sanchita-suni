@@ -1,0 +1,40 @@
+name: Idea box
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  thank:
+    if: github.event.action == 'opened' && contains(github.event.issue.labels.*.name, 'idea')
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          gh issue comment "${{ github.event.issue.number }}" --repo "${{ github.repository }}" \
+            --body "Ooh. Thanks for this! I read every idea that lands here. If it makes the board, you'll see it on my profile."
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  add-to-board:
+    # Only runs when Sally adds the "on-the-board" label, so nothing goes up unreviewed.
+    if: github.event.action == 'labeled' && github.event.label.name == 'on-the-board' && github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python .github/scripts/update_readme.py idea
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md data/ideas.json
+          git commit -m "Add idea #${{ github.event.issue.number }} to the board" || exit 0
+          git push
+      - run: |
+          gh issue comment "${{ github.event.issue.number }}" --repo "${{ github.repository }}" \
+            --body "It made the board! It's on my profile now: https://github.com/${{ github.repository_owner }}"
+          gh issue close "${{ github.event.issue.number }}" --repo "${{ github.repository }}"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
