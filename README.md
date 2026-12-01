@@ -21,7 +21,7 @@ Third-year CS at PES University. 30+ builds so far, and lately most of them turn
 → [**Rewynd**](https://github.com/sanchita-suni/Rewynd)
 
 **"What if a robot arm could catch what I throw?"**<br>
-→ [**Predictive Catching Arm**](https://github.com/sanchita-suni/Predictive-Catching-Arm): predicting the throw turned out easy. Getting there in time didn't.
+→ [**Predictive Catching Arm**](https://github.com/sanchita-suni/Predictive-Catching-Arm): predicting the throw was easy. Catching it took three fixes (0% → 95%+ catch rate).
 
 ### Voice agents at Murf AI (Mar to Oct 2026)
 
@@ -31,7 +31,7 @@ I gave voice agents to everything that would sit still: [I gave OpenClaw a voice
 
 🛠️ **Gargi**: a quadruped I designed from scratch. Currently learning to walk.<br>
 🌱 **Swara**: a farm rover for my family's food forest.<br>
-🎯 **Catching arm**: works in simulation; getting there in time is the next fight.
+🎯 **Catching arm**: catches 95%+ of throws in simulation. Next: a real camera.
 
 ### Got an idea? I probably have one too.
 
