@@ -4,6 +4,8 @@ Sundays as a kid meant carrying the toolbox for my dad. Two engineers for parent
 
 Third-year CS at PES University. 30+ builds so far, and lately most of them turn into robots.
 
+**Everything I've built lives at [sanchita-suni.github.io](https://sanchita-suni.github.io)**
+
 ### Idea → what it became
 
 **"What if a trekking group could find each other with zero signal?"**<br>
@@ -51,5 +53,5 @@ I gave voice agents to everything that would sit still: [I gave OpenClaw a voice
 
 <img src="assets/gargi_walking.svg" alt="A dot-drawn quadruped walking across the page" width="100%">
 
-<p align="center"><i>Gargi says hi.</i> · <a href="https://www.linkedin.com/in/sanchita-sunil">LinkedIn</a> · <a href="https://www.youtube.com/@sans_stack">YouTube</a> · <a href="https://www.instagram.com/sans.stack/">Instagram</a> · <a href="https://waitihaveanidea.substack.com">Substack</a> · <a href="https://dev.to/sanchita_sunil">Dev.to</a> · sanchitasunilj@gmail.com<br>
+<p align="center"><i>Gargi says hi.</i> · <a href="https://sanchita-suni.github.io">Portfolio</a> · <a href="https://www.linkedin.com/in/sanchita-sunil">LinkedIn</a> · <a href="https://www.youtube.com/@sans_stack">YouTube</a> · <a href="https://www.instagram.com/sans.stack/">Instagram</a> · <a href="https://waitihaveanidea.substack.com">Substack</a> · <a href="https://dev.to/sanchita_sunil">Dev.to</a> · sanchitasunilj@gmail.com<br>
 When I'm not building: Bharatanatyam, painting, running.</p>
